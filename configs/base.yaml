@@ -1,0 +1,15 @@
+alpha: 0.05
+power_target: 0.80
+correction_method: fdr_bh
+
+business:
+  aov_values: [20.0, 30.0, 50.0]
+  aov_reference: 30.0
+
+segments:
+  total_ads_buckets: 4
+  daypart_bins:
+    night: [0, 5]
+    morning: [6, 11]
+    afternoon: [12, 17]
+    evening: [18, 23]
